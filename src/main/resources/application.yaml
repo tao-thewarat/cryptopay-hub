@@ -1,3 +1,24 @@
 spring:
   application:
     name: cryptopay-api
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cryptopay
+    username: cryptopay
+    password: cryptopay_secret
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        "[format_sql]": true
+        jdbc:
+          "[time_zone]": UTC
+
+  flyway:
+    enabled: true
+
+server:
+  port: 8080

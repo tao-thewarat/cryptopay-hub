@@ -1,0 +1,9 @@
+CREATE TABLE payments (
+    id UUID PRIMARY KEY,
+    reference VARCHAR(100) NOT NULL UNIQUE,
+    asset_code VARCHAR(20) NOT NULL,
+    amount NUMERIC(38, 18) NOT NULL,
+    status VARCHAR(30) NOT NULL,
+    created_at TIMESTAMP WITH TIME ZONE NOT NULL,
+    updated_at TIMESTAMP WITH TIME ZONE NOT NULL
+);
